@@ -1,1 +1,165 @@
-
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SR1 Roofing • Free roof inspections in Dallas–Fort Worth</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px;--red:#b42c38;--ink:#252d31;--line:#34312d38;--paper:#f3ede3}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "Helvetica Neue",Arial,sans-serif}
+a,button{font:inherit;color:inherit;cursor:pointer;text-decoration:none}button{background:none;border:none}a:hover,button:hover,summary:hover{color:var(--red)}
+header,.flex,.actions,summary{display:flex;align-items:center;gap:12px}
+header{position:fixed;inset:0 0 auto;z-index:8;padding:12px 3%;background:linear-gradient(var(--paper) 70%,transparent);transition:.35s}
+header.scrolled{background:#f5efe5f5;box-shadow:0 1px 10px #2221}
+header a:first-child{margin-right:auto}header img{display:block;width:94px;mix-blend-mode:multiply}
+.pill,.circle{border:1px solid var(--line);border-radius:40px;display:inline-flex;align-items:center;justify-content:center;gap:13px;padding:0 20px;height:46px;font-size:.94rem;font-weight:500;transition:.25s}
+.circle{width:44px;height:44px;padding:0}.dark,.pill:hover,.circle:hover{background:var(--ink);color:white}.dark:hover{background:var(--red);color:white}
+i{width:18px;height:9px;border-block:1px solid}
+#thread{position:fixed;left:3%;top:90px;height:calc(100svh - 120px);width:2px;background:#a0643730;z-index:4;pointer-events:none}
+#thread div,.spark{background:#fff9e6;box-shadow:0 0 4px #ffa244,0 0 12px 3px #ee954ea6;position:relative}
+#thread div:after{content:'';width:7px;height:7px;border:1px solid #994623;background:ivory;position:absolute;bottom:-4px;left:-3px;border-radius:50%}
+.hero{text-align:center;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:76px 0 22px;overflow:hidden}
+.art{height:clamp(230px,40svh,32vw);position:relative;margin-bottom:-1vw;transform:translateY(var(--lift,0px))}
+.art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 44%;mask-image:linear-gradient(transparent,black 7%,black 87%,transparent)}
+.left{clip-path:inset(0 52.3% 0 0);--start:-18vw}.right{clip-path:inset(0 0 0 47.7%);--start:18vw}
+.art img{animation:meet 1.35s cubic-bezier(.22,.8,.24,1) both}
+@keyframes meet{from{transform:translateX(var(--start));opacity:0}}
+.spark{position:absolute;left:47.7%;top:47%;width:4px;height:4px;border-radius:50%;animation:shine 2s 1.3s infinite alternate}
+@keyframes shine{to{box-shadow:0 0 12px 8px #ffbc62}}
+small,.kicker{display:block;letter-spacing:.24em;text-transform:uppercase;font-size:.73rem;font-weight:500;color:var(--red)}
+.hero small{color:inherit;position:relative;letter-spacing:.31em}
+h1,h2,h3,blockquote{font-weight:600;line-height:1.01;letter-spacing:-.055em;margin:0;text-wrap:balance}
+h1{font-size:clamp(50px,5vw,96px);margin:20px 0}
+em{font-style:normal;color:var(--red)}p{max-width:52ch;color:#545557;margin:18px 0;text-wrap:pretty}
+.hero p{max-width:49ch;margin:0 auto;text-wrap:balance}.actions{justify-content:center;flex-wrap:wrap;margin-top:26px}
+.scroll{margin:19px auto 0;font-size:10px;letter-spacing:.28em;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.scroll:before{content:'↓';font-size:15px;letter-spacing:0}
+section,footer{padding:clamp(68px,8vw,155px) 8%}
+h2{font-size:clamp(43px,5.6vw,112px);margin:20px 0 36px}
+h3{font-size:clamp(27px,2.8vw,58px);margin:12px 0}
+.grid,.stats,.foot{display:grid;grid-template-columns:1fr 1fr;gap:5vw}
+.stats{grid-template-columns:repeat(4,1fr);padding-block:44px;border-block:1px solid var(--line);gap:22px}
+.stats b{display:block;font-size:clamp(33px,4vw,88px);letter-spacing:-.06em;font-weight:550}
+.stats small{letter-spacing:.13em;font-size:.65rem}
+.light{background:#fbf8f1}
+.photo{overflow:hidden;border-radius:10px;box-shadow:0 26px 37px -25px #29241d88;margin-bottom:32px;display:block;position:relative}
+.photo img,.pic{width:100%;aspect-ratio:1.52;object-fit:cover;display:block;transition:transform .7s;border-radius:10px}
+.photo:hover img{transform:scale(1.045)}
+.photo:after{content:'↗';position:absolute;bottom:16px;right:16px;border-radius:50%;background:white;width:42px;line-height:42px;text-align:center}
+.line,details,.resource{border-top:1px solid var(--line);padding:22px 0}
+.resource{display:flex;justify-content:space-between;gap:20px;font-size:clamp(21px,2.1vw,43px);letter-spacing:-.035em}
+.resource:after{content:'↗';color:var(--red)}
+.vow{font-size:clamp(41px,6vw,125px);line-height:1.08;letter-spacing:-.055em;font-weight:550;margin-top:32px}
+.vow div:hover{color:var(--red)}
+.center{align-items:center}.tall{aspect-ratio:1}
+summary{list-style:none;cursor:pointer;font-size:clamp(21px,2vw,40px);letter-spacing:-.04em;line-height:1.2}
+summary::-webkit-details-marker{display:none}summary:after{content:'+';margin-left:auto;color:var(--red)}
+[open]>summary:after{content:'−'}details p{margin-bottom:5px}
+.sticky{position:sticky;top:120px;align-self:start}
+#servicePhoto{aspect-ratio:1.06}
+.underline{border-bottom:1px solid;padding-bottom:3px}
+#layers{position:relative;aspect-ratio:1;perspective:1000px}
+.layer{position:absolute;left:18%;width:64%;height:53%;top:calc(24% + var(--n)*9%);transform:rotateX(61deg) rotateZ(-37deg);background:var(--surface);box-shadow:0 5px #302b25,0 19px 24px #24190938;transition:.55s;opacity:.74}
+.layer.active{opacity:1;translate:0 -5%;outline:3px solid #f2974d;box-shadow:0 5px #773914,0 10px 32px #eb824d99}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}.tabs button{border:1px solid var(--line);padding:8px 13px;border-radius:26px}
+.tabs [aria-pressed=true]{background:var(--ink);color:white}
+#explain{min-height:5em}
+.process{counter-reset:step}.process article{display:grid;grid-template-columns:55px 1fr 1.2fr;gap:20px;align-items:center;border-top:1px solid var(--line);padding:18px 0}
+.process article:before{counter-increment:step;content:'0' counter(step);color:var(--red)}
+.benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}.benefits div{font-size:1.3rem;border-top:1px solid var(--line);padding:20px 0}.benefits div:before{content:'✓';color:var(--red);margin-right:12px}
+blockquote{font-size:clamp(30px,3.6vw,72px);line-height:1.13;max-width:32ch;margin:34px 0;letter-spacing:-.04em}
+#reviews .flex{margin:23px 0;flex-wrap:wrap}#author{margin-right:auto}
+.night{background:#11191f;color:#faf4e8;--line:#fff4}
+.scene{position:relative;text-align:center;isolation:isolate;min-height:75svh;padding-top:8vw;overflow:hidden}
+.scene img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.scene:before{position:absolute;inset:0;content:'';background:linear-gradient(#11191ff5,#10172369 46%,transparent 75%,#11191f);z-index:-1}
+.scene svg{width:100%;position:absolute;left:0;bottom:0;filter:drop-shadow(0 0 6px orange);pointer-events:none}
+.night p,.night small{color:#d7d7d4}.night .pill{background:var(--paper);color:var(--ink)}.night .pill:hover{background:var(--red);color:white}
+form{display:grid;gap:16px}input,textarea,select{font:inherit;color:inherit;width:100%;padding:12px 0;background:none;border:none;border-bottom:1px solid var(--line);border-radius:0}option{color:black}label{font-size:.9rem}form .grid{gap:16px}form p{font-size:.85rem;margin:0}
+footer{border-top:1px solid var(--line);font-size:.9rem}.foot{grid-template-columns:1.25fr 1fr 1fr 1fr;gap:28px}.foot a{display:block;margin:7px 0}.foot small{margin-bottom:20px}.foot img{width:110px}
+dialog{background:var(--paper);color:inherit;border:none;border-radius:18px;width:min(470px,94vw);padding:26px;margin:12px 2vw auto auto}dialog::backdrop{background:#14191d77;backdrop-filter:blur(5px)}dialog button{float:right}nav{clear:both}nav a{display:block;font-size:1.5rem;letter-spacing:-.04em;border-bottom:1px solid var(--line);padding:6px}
+.motion .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .8s}.motion .seen{opacity:1;transform:none}
+.still *{animation:none!important;transition:none!important;scroll-behavior:auto!important}.still .reveal{opacity:1;transform:none}
+@media(max-width:780px){
+header{padding:9px 4%;gap:6px}header img{width:70px}header .desktop,.phone span{display:none}.phone:after{content:"Call";font-size:14px}header .dark{font-size:0;gap:0}.desktop{display:none}header .pill{font-size:13px;padding:0 12px;height:40px}
+#thread{left:2.6%;top:70px}.hero{padding:84px 0 32px}.art{height:46vw;margin-bottom:32px}.hero small{font-size:10px;letter-spacing:.22em}h1{font-size:8.65vw;line-height:1.05}.hero p{padding:0 7%;font-size:15px}.actions{gap:8px}.actions .pill{font-size:14px;padding:0 15px}
+.grid,.stats,.foot{gap:30px}.grid,.foot{grid-template-columns:1fr}.stats,.benefits{grid-template-columns:1fr 1fr}.stats{gap:22px 10px}.benefits div{font-size:1rem}.sticky{position:static}#servicePhoto{aspect-ratio:1.7}
+.process article{grid-template-columns:28px 1fr;gap:0 12px}.process p{grid-column:2;margin-top:0}
+.scene{padding-top:70px;min-height:620px}.scene img{object-position:center bottom}.scene svg{bottom:15%}
+form .grid{gap:16px}.foot{grid-template-columns:1fr 1fr;font-size:.82rem;gap:22px 10px}.foot a{overflow-wrap:anywhere}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style></head><body id="top">
+<header><a href="#top"><img src="assets/images/sr1-logo.png" alt="SR1 Roofing"></a><button class="circle desktop" id="pause" aria-label="Pause motion">Ⅱ</button><button class="circle desktop" id="size" aria-label="Enlarge text">A+</button><a class="phone" href="tel:+18178793407"><span>817-879-3407</span></a><a class="pill" href="#inspection">Free inspection</a><button class="pill dark" id="openMenu">Menu <i></i></button></header>
+<dialog id="menu"><button class="circle" aria-label="Close menu">×</button><nav><a href="#work">Our work</a><a href="#about">About SR1</a><a href="#services">Services</a><a href="#anatomy">Inside a roof</a><a href="#process">How we work</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#resources">Roofing guides</a><a href="#locations">Locations</a><a href="#inspection">Contact us</a><a href="tel:+18178793407">Call 817-879-3407</a></nav></dialog>
+<div id="thread" hidden><div></div></div>
+<main>
+<div class="hero">
+<div class="art" aria-hidden="true"><img class="left" src="assets/images/hero-left.jpg" alt=""><img class="right" src="assets/images/hero-left.jpg" alt=""><div class="spark"></div></div>
+<small>Dallas–Fort Worth Roofing</small>
+<h1>Texas weather is tough.<br>Your roof should be <em>tougher.</em></h1>
+<p>We inspect, repair and replace roofs for homes and businesses across North Texas.</p>
+<div class="actions"><a class="pill dark" href="#inspection">Get a free inspection</a><a class="pill" href="#work">See our work</a></div>
+<a class="scroll" href="#trust">Scroll</a></div>
+<section class="stats" id="trust"><div><b>20 years</b><small>Experience</small></div><div><b>4.8 / 5</b><small>66 Google reviews</small></div><div><b>5 years</b><small>Installation warranty</small></div><div><b>Lifetime</b><small>Manufacturer warranty</small></div></section>
+<section id="work"><small>Selected work</small><h2>Under a <em>Texas sky.</em></h2>
+<div class="grid line"><article><a class="photo" href="https://sr1roofing.com/gallery/"><img src="assets/images/project-brick-home.webp" alt="Brick home with a steep shingle roof framed by trees"></a><small>Residential · 01</small><h3>Steep gables</h3><p>Where two slopes meet, water collects. We check these valleys for lifted shingles and worn flashing.</p></article>
+<article><a class="photo" href="https://sr1roofing.com/gallery/"><img src="assets/images/project-sunlit-roof.webp" alt="Sunlit roof beneath mature trees"></a><small>Residential · 02</small><h3>Low rooflines</h3><p>On a wide roof shaded by trees, we look for trapped debris and check that water can reach the gutters.</p></article></div>
+<a class="pill dark" href="https://sr1roofing.com/gallery/">Explore the full gallery ↗</a></section>
+<section class="light"><small>Our commitments</small><div class="vow"><div>Show you the damage.</div><div>Explain the options.</div><div>Put costs in writing.</div><div><em>Stand behind the work.</em></div></div></section>
+<section id="about" class="grid center"><img class="pic tall" src="assets/images/roofing-crew.webp" alt="SR1 crew member on the roof"><div><small>About SR1 Roofing</small><h2>Family owned.<br><em>Texas based.</em></h2><p>From our office in White Settlement, we serve homeowners, property managers and businesses across Dallas–Fort Worth.</p><p>After a storm, the first question is often whether a leak means replacing the whole roof. We photograph the damage and walk you through what can be repaired.</p><a class="underline" href="https://sr1roofing.com/about/">Meet SR1 ↗</a></div></section>
+<section id="services" class="light"><small>Residential &amp; commercial</small><h2>What we <em>cover.</em></h2><div class="grid"><div id="serviceList"><details open data-photo="assets/images/residential-roofing.webp"><summary><small>01</small>Residential roofing</summary><p>From missing shingles to a full reroof, we inspect the deck and match materials to your home. <a class="underline" href="https://sr1roofing.com/services/residential/">Learn more ↗</a></p></details><details  data-photo="assets/images/commercial-roofing.webp"><summary><small>02</small>Commercial roofing</summary><p>Plan installation or maintenance for flat, TPO and metal roofing systems around your operating hours. <a class="underline" href="https://sr1roofing.com/services/commercial-roofing/">Learn more ↗</a></p></details><details  data-photo="assets/images/roofing-crew.webp"><summary><small>03</small>Roof repairs</summary><p>We trace the source of leaks and check shingles, seams and flashing before recommending a repair. <a class="underline" href="https://sr1roofing.com/services/roof-repair/">Learn more ↗</a></p></details><details  data-photo="assets/images/roof-replacement.webp"><summary><small>04</small>Roof replacement</summary><p>Compare materials and costs when widespread damage makes repeated repairs impractical. <a class="underline" href="https://sr1roofing.com/services/">Learn more ↗</a></p></details><details  data-photo="assets/images/roof-inspections.webp"><summary><small>05</small>Roof inspections</summary><p>Get a condition report with photos after hail, high winds or a suspected leak. <a class="underline" href="https://sr1roofing.com/services/roof-inspection/">Learn more ↗</a></p></details><details  data-photo="assets/images/tile-specialty.webp"><summary><small>06</small>Tile & specialty</summary><p>Ask about matching replacement tiles, copper details and standing seam work. <a class="underline" href="https://sr1roofing.com/services/tile-specialty/">Learn more ↗</a></p></details><details  data-photo="assets/images/multifamily-roofing.webp"><summary><small>07</small>Multifamily roofing</summary><p>Coordinate repairs across apartment buildings with one point of contact. <a class="underline" href="https://sr1roofing.com/services/multi-family/">Learn more ↗</a></p></details><details  data-photo="assets/images/gutters.webp"><summary><small>08</small>Gutters</summary><p>Keep water moving from roof edges to downspouts with correctly fitted gutters. <a class="underline" href="https://sr1roofing.com/services/gutters/">Learn more ↗</a></p></details><details  data-photo="assets/images/fencing.webp"><summary><small>09</small>Fencing</summary><p>Include damaged fence sections in your storm restoration estimate. <a class="underline" href="https://sr1roofing.com/services/fencing/">Learn more ↗</a></p></details></div><div class="sticky"><img class="pic" id="servicePhoto" src="assets/images/residential-roofing.webp" alt="Residential roofing"><p><a href="#inspection" class="underline">Ask about your property ↗</a></p></div></div></section>
+<section id="anatomy" class="grid center"><div><small>Interactive roof guide</small><h2>Below the <em>shingles.</em></h2><p>Choose a component to see its role in a typical pitched roof.</p><div class="tabs"><button>Shingles</button><button>Flashing</button><button>Underlayment</button><button>Membrane</button><button>Decking</button><button>Framing</button></div><p id="explain" aria-live="polite"></p></div><div id="layers" aria-hidden="true"><div class="layer" style="--surface:repeating-linear-gradient(#343a41 0 14%,#151618 14% 16%);--n:-2.5;z-index:6;"></div><div class="layer" style="--surface:linear-gradient(90deg,#a9abac,white,#777);--n:-1.5;z-index:5;clip-path:polygon(0 0,100% 0,100% 10%,10% 10%,10% 100%,0 100%)"></div><div class="layer" style="--surface:#696c72;--n:-0.5;z-index:4;"></div><div class="layer" style="--surface:#24272a;--n:0.5;z-index:3;"></div><div class="layer" style="--surface:repeating-linear-gradient(90deg,#ce965e,#efc790 25%,#ac734b 25.5%);--n:1.5;z-index:2;"></div><div class="layer" style="--surface:repeating-linear-gradient(90deg,#a46133 0 6%,transparent 6% 19%);--n:2.5;z-index:1;"></div></div></section>
+<section id="process" class="process light"><small>How we work</small><h2>From first look<br>to <em>final nail.</em></h2>
+<article><h3>Inspect</h3><p>Tell us where you noticed a problem. We check the roof, flashing and drainage for signs of damage.</p></article>
+<article><h3>Document</h3><p>See close-up photos and a written account of what we found.</p></article>
+<article><h3>Estimate</h3><p>Compare the scope, materials and cost of repair or replacement before you decide.</p></article>
+<article><h3>Install</h3><p>We plan around the forecast, protect your property and update you each day.</p></article>
+<article><h3>Review</h3><p>Walk through the finished work and review the warranty documents for your roof.</p></article></section>
+<section><small>When you hire SR1</small><h2>What comes with <em>your roof.</em></h2>
+<div class="benefits"><div>Lifetime manufacturer warranty</div><div>5-year installation warranty</div><div>Financing available</div><div>Fully insured</div><div>Locally owned</div><div>20 years of experience</div></div><p>Coverage depends on the product and installation. Ask for the written terms and financing options for your project.</p><a href="#inspection" class="underline">Request a quote ↗</a></section>
+<section class="light" id="reviews"><small>Google reviews · 4.8 / 5</small><h2>In their <em>words.</em></h2>
+<blockquote aria-live="polite"></blockquote><div class="flex"><strong id="author"></strong><button class="circle" aria-label="Previous review">←</button><button class="circle" aria-label="Next review">→</button></div><a class="underline" href="https://sr1roofing.com/">Reviews on SR1 Roofing ↗</a></section>
+<section id="faq"><small>Homeowner questions</small><h2>Before you <em>decide.</em></h2><details><summary>Does a leak mean I need a new roof?</summary><p>A damaged shingle or flashing can cause a localized leak. We inspect the surrounding material and deck to see how far the damage extends.</p></details><details><summary>How many layers can my roof have?</summary><p>The answer depends on your roof structure, existing coverings and local requirements. We check the current layers before estimating.</p></details><details><summary>Can you install over an old roof?</summary><p>Sometimes. A tear-off lets us inspect the deck and replace deteriorated sections. Ask whether an overlay is suitable for your property.</p></details><details><summary>What will the work cost?</summary><p>Roof area, pitch, material, access and underlying damage affect pricing. Request a free inspection for a property-specific estimate.</p></details><details><summary>How long will installation take?</summary><p>We estimate the schedule after reviewing the size, complexity and forecast. We keep you updated as work progresses.</p></details><details><summary>Can you check for hail damage?</summary><p>Yes. Tell us when the storm occurred and what you noticed from the ground. We can inspect and photograph the affected areas.</p></details><details><summary>Is financing available?</summary><p>Yes. Contact the team for current options, eligibility and terms.</p></details><details><summary>What does the warranty cover?</summary><p>Manufacturer coverage relates to the product. The installation warranty relates to workmanship. Request written exclusions and eligibility details for your roof.</p></details></section>
+<section id="resources" class="light"><small>Roofing guides</small><h2>For your <em>next project.</em></h2>
+<a class="resource" href="https://sr1roofing.com/blog/4-best-roofing-materials-ranked-by-cost-and-durability/">Compare roofing materials by cost and durability</a>
+<a class="resource" href="https://sr1roofing.com/blog/understanding-roof-warranties-what-fort-worth-homeowners-really-need-to-know/">Understand your roof warranty</a>
+<a class="resource" href="https://sr1roofing.com/blog/smart-roof-tech-drones-the-future-of-fort-worth-roofing/">How drones can help inspect your roof</a><a class="pill" href="https://sr1roofing.com/blog/">All articles ↗</a></section>
+<section id="locations"><small>Our offices</small><h2>Talk to a <em>local team.</em></h2><div class="grid"><article class="line"><h3>Dallas–Fort Worth</h3><p>700 Jim Wright Fwy, Ste B5, White Settlement, TX 76108</p><a href="tel:+1817-879-3407">817-879-3407</a> · <a class="underline" href="https://maps.google.com/?q=700%20Jim%20Wright%20Fwy%2C%20Ste%20B5%2C%20White%20Settlement%2C%20TX%2076108">Map ↗</a></article><article class="line"><h3>Gentry, Arkansas</h3><p>329 Melissa Ln, Gentry, AR 72734</p><a href="tel:+1479-599-8604">479-599-8604</a> · <a class="underline" href="https://maps.google.com/?q=329%20Melissa%20Ln%2C%20Gentry%2C%20AR%2072734">Map ↗</a></article></div></section>
+<section class="night scene"><img src="assets/images/night-home.webp" alt=""><h2>Everything you love<br>is under one roof.</h2><a class="pill" href="#inspection">Get a free inspection ↓</a><svg viewBox="0 0 1200 300" aria-hidden="true"><path d="M0 260H125L340 110L458 191L695 25L999 239H1200" pathLength="1" stroke-dasharray="1" stroke="#ffe0ae" fill="none" stroke-width="2"/></svg></section>
+<section id="inspection" class="night grid"><div><small>Free inspection · Quick quote</small><h2>Tell us about<br>your roof.</h2><p>Prefer to speak with someone?</p><a class="pill" href="tel:+18178793407">Call 817-879-3407</a><p><a class="underline" href="https://sr1roofing.com/contact-us/">Use SR1’s online contact form ↗</a></p></div>
+<form><label>Full name<input required name="Name" autocomplete="name" maxlength="90"></label><div class="grid"><label>Email<input type="email" name="Email" required autocomplete="email"></label><label>Phone (optional)<input type="tel" name="Phone" autocomplete="tel"></label></div>
+<label>City or ZIP code<input required name="Location" maxlength="90"></label><label>What do you need?<select name="Service"><option>Free inspection</option><option>Residential roofing</option><option>Commercial roofing</option><option>Roof repairs</option><option>Roof replacement</option><option>Roof inspections</option><option>Tile & specialty</option><option>Multifamily roofing</option><option>Gutters</option><option>Fencing</option></select></label><label>What have you noticed?<textarea name="Details" maxlength="600" rows="3" placeholder="For example, a ceiling stain after last night’s storm"></textarea></label><button class="pill">Prepare inspection email ↗</button><p role="status">This opens a draft in your email app. Review it and press send to reach SR1.</p></form></section></main>
+<footer class="night"><div class="foot"><div><img src="assets/images/sr1-logo.png" alt="SR1 Roofing"><a href="mailto:info@sr1roofing.com">info@sr1roofing.com</a><a href="tel:+18178793407">817-879-3407</a><a href="tel:+14795998604">479-599-8604</a></div><div><small>Explore</small><a href="#about">About</a><a href="#work">Gallery</a><a href="#faq">FAQ</a><a href="#resources">Blog</a><a href="#locations">Locations</a><a href="#inspection">Contact</a></div><div><small>Services</small><a href="https://sr1roofing.com/services/residential/">Residential roofing</a><a href="https://sr1roofing.com/services/commercial-roofing/">Commercial roofing</a><a href="https://sr1roofing.com/services/roof-repair/">Roof repairs</a><a href="https://sr1roofing.com/services/">Roof replacement</a><a href="https://sr1roofing.com/services/roof-inspection/">Roof inspections</a><a href="https://sr1roofing.com/services/tile-specialty/">Tile & specialty</a><a href="https://sr1roofing.com/services/multi-family/">Multifamily roofing</a><a href="https://sr1roofing.com/services/gutters/">Gutters</a><a href="https://sr1roofing.com/services/fencing/">Fencing</a></div><div><small>Follow SR1</small><a href="https://www.instagram.com/sr1roofing">Instagram ↗</a><a href="https://www.facebook.com/sr1roofs/">Facebook ↗</a><a href="https://www.linkedin.com/company/sr1-roofing">LinkedIn ↗</a></div></div><br><div class="line">© SR1 Roofing <a style="float:right" href="#top">Back to top ↑</a></div></footer>
+<script>
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)]
+$('#openMenu').onclick=()=>$('#menu').showModal()
+$('#menu').onclick=e=>{if(e.target.closest('button,a')||e.target===$('#menu'))$('#menu').close()}
+$('#size').onclick=e=>{document.documentElement.style.fontSize=e.target.textContent==='A+'?'120%':'';e.target.textContent=e.target.textContent==='A+'?'A−':'A+'}
+const list=all('#services details')
+function showImage(d){$('#servicePhoto').src=d.dataset.photo;$('#servicePhoto').alt=d.querySelector('summary').innerText}
+list.forEach(d=>{d.onmouseenter=()=>showImage(d);d.ontoggle=()=>{if(d.open){list.forEach(x=>{if(d!==x)x.open=false});showImage(d)}}})
+$('#serviceList').onmouseleave=()=>showImage(list.find(d=>d.open)||list[0])
+const info=['The outer surface takes the impact of weather and sheds rain down the slope.','Metal flashing directs water around joints, vents and chimneys. It sits at these details rather than across the whole roof.','Underlayment gives the roof deck a second barrier beneath the shingles.','Self-adhering membrane can protect vulnerable areas such as valleys and eaves.','Wood panels provide a continuous surface for fastening roofing materials.','Rafters or trusses carry the roof and transfer its weight to the walls.']
+all('.tabs button').forEach((btn,i)=>btn.onclick=()=>{all('.tabs button').forEach((b,j)=>{b.setAttribute('aria-pressed',i===j);all('.layer')[j].classList.toggle('active',i===j)});$('#explain').textContent=info[i]})
+$('.tabs button').click()
+let index=0
+const reviews=[['They came out the same day to apply a tarp.','Victoria Kollas · April 2022'],['Roof took one day and entire project was completed in about 3 days.','Shawn G · April 2020'],['The entire exterior looks fantastic!','Michelle Hopper · March 2020']]
+function quote(n){index=(n+3)%3;$('blockquote').textContent='“'+reviews[index][0]+'”';$('#author').textContent=reviews[index][1]}
+quote(0);all('#reviews button').forEach((b,i)=>b.onclick=()=>quote(index+(i?1:-1)))
+$('form').onsubmit=e=>{e.preventDefault();const body=Array.from(new FormData(e.target),([k,v])=>k+': '+v).join('\n');$('form p').textContent='Send the draft in your email app. If it did not open, email info@sr1roofing.com or use the online form.';location.href='mailto:info@sr1roofing.com?subject=Free%20roof%20inspection&body='+encodeURIComponent(body)}
+let still=matchMedia('(prefers-reduced-motion: reduce)').matches
+function draw(){
+ const y=scrollY,progress=y/Math.max(1,document.body.scrollHeight-innerHeight)
+ $('header').classList.toggle('scrolled',y>35)
+ $('#thread').hidden=y<70||still
+ $('#thread div').style.height=progress*100+'%'
+ $('.art').style.setProperty('--lift',still?'0px':Math.min(80,y*.19)+'px')
+ $('.scene path').style.strokeDashoffset=still?0:Math.min(1,Math.max(0,$('.scene').getBoundingClientRect().top/innerHeight))
+}
+function motion(){document.documentElement.classList.toggle('still',still);$('#pause').textContent=still?'▶':'Ⅱ';$('#pause').ariaLabel=still?'Resume motion':'Pause motion';draw()}
+$('#pause').onclick=()=>{still=!still;motion()};motion()
+addEventListener('scroll',draw,{passive:true});addEventListener('resize',draw)
+if('IntersectionObserver' in window){
+const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');io.unobserve(e.target)}}),{rootMargin:'0px 0px 60px'})
+document.body.classList.add('motion')
+all('section h2,.vow div,.process article,.photo,.benefits div').forEach(el=>{el.classList.add('reveal');io.observe(el)})
+}
+</script></body></html>
